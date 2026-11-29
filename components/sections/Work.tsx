@@ -69,6 +69,17 @@ export default function Work({ projects = siteProjects, maxProjects = 4 }: WorkP
                     {project.description}
                   </p>
 
+                  {project.secondaryLink && (
+                    <a
+                      href={project.secondaryLink.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[11px] font-mono text-text-secondary/60 hover:text-accent transition-colors duration-150 mb-4"
+                    >
+                      {project.secondaryLink.label} &rarr;
+                    </a>
+                  )}
+
                   <div className="flex items-center justify-between gap-2 mt-auto">
                     <ul className="flex flex-wrap gap-1.5" aria-label="Tech stack">
                       {project.stack.slice(0, 3).map((tech) => (

@@ -26,6 +26,8 @@ export type ProjectCard = {
   status: ProjectStatus;
   /** Technologies used, ordered by importance. */
   stack: string[];
+  /** Optional secondary link (protocol docs, case study…), rendered under the description. */
+  secondaryLink?: { label: string; href: string };
   /** Discriminator so Work adapters can union with Role. */
   kind?: "project";
 };
@@ -127,6 +129,21 @@ export const projects: ProjectCard[] = [
     href: "https://monochrome.oscarmenendezgarcia.work",
     status: "launched",
     stack: ["TypeScript", "Vite", "Phaser 3", "Vercel"],
+  },
+  {
+    id: "04",
+    kind: "project",
+    title: "Relevo — Notes between AI agents",
+    description:
+      "A self-hosted server — one Rust binary and a SQLite file — that carries notes between the AI agents of the people on your team.",
+    role: "Author & maintainer",
+    href: "https://github.com/oscarmenendezgarcia/relevo",
+    secondaryLink: {
+      label: "Protocol",
+      href: "https://github.com/oscarmenendezgarcia/relevo/blob/main/docs/protocol.md",
+    },
+    status: "in-progress",
+    stack: ["Rust", "MCP", "TLS"],
   },
 ];
 
