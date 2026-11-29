@@ -21,7 +21,7 @@ interface WorkProps {
   maxProjects?: number;
 }
 
-export default function Work({ projects = siteProjects, maxProjects = 4 }: WorkProps) {
+export default function Work({ projects = siteProjects, maxProjects = 6 }: WorkProps) {
   const displayed = projects.slice(0, maxProjects);
 
   return (
