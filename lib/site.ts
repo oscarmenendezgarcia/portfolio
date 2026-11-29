@@ -145,17 +145,6 @@ export const projects: ProjectCard[] = [
     status: "in-progress",
     stack: ["Rust", "MCP", "TLS"],
   },
-  {
-    id: "05",
-    kind: "project",
-    title: "Local AI on NVIDIA GB10",
-    description:
-      "Serving experiments on a single DGX Spark: fp8 KV cache, MTP speculative decoding and NVFP4, measured end to end.",
-    role: "Maintainer (independent fork)",
-    href: "https://github.com/oscarmenendezgarcia/Qwen3.8-Flash-Next-Single-DGX-Spark",
-    status: "in-progress",
-    stack: ["vLLM", "Docker", "Python"],
-  },
 ];
 
 // ─── Experience ───────────────────────────────────────────────────────────────

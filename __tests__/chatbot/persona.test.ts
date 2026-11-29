@@ -23,8 +23,8 @@ describe("buildSystemPrompt", () => {
   });
 
   it("stays under 5 000 characters", () => {
-    // Budget raised from 4 000 when the fifth project card (GB10), the
-    // Relevo card and the fourth philosophy principle landed.
+    // Budget raised from 4 000 when the Relevo card and the fourth
+    // philosophy principle landed (prompt sits at ~4.3k chars).
     const prompt = buildSystemPrompt();
     assert.ok(
       prompt.length < 5_000,
