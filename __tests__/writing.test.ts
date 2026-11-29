@@ -12,8 +12,8 @@ const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const VALID_PLATFORMS = new Set(["LinkedIn", "X", "Blog"]);
 
 describe("articles data", () => {
-  it("has at least 2 articles", () => {
-    assert.ok(ARTICLES.length >= 2, "Expected at least 2 articles");
+  it("is an array — empty is allowed while the section is disabled", () => {
+    assert.ok(Array.isArray(ARTICLES), "ARTICLES must be an array");
   });
 
   it("no article uses a placeholder href", () => {

@@ -80,7 +80,6 @@ export const site = {
     { label: "Assistant", href: "#assistant" },
     { label: "Work", href: "#work" },
     { label: "Philosophy", href: "#philosophy" },
-    { label: "Writing", href: "#writing" },
     { label: "Contact", href: "#contact" },
   ] satisfies NavLink[],
   socials: [
