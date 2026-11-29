@@ -66,16 +66,16 @@ export type Education = {
 
 export const site = {
   name: "Oscar Menéndez García",
-  role: "Senior Backend Engineer @ empathy.co",
+  role: "Senior Backend Engineer @ empathy.co · AI Agent Systems",
   location: "Gijón, Spain",
   /** Canonical URL. Override with NEXT_PUBLIC_SITE_URL in production. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://portfolio.local",
   /** ≤160 characters — used in <meta name="description"> and OpenGraph */
   description: "Full-stack systems, AI products, and interfaces worth using.",
   /** 2-sentence narrative — used by the chatbot persona. */
-  bio: "I design and run cloud-native microservices for empathy.co, where I've spent the last seven years scaling search-relevance infrastructure. I care about CI/CD that gets out of the way, observability that pages the right person, and code a teammate can read without a tour guide.",
+  bio: "I design and run cloud-native microservices for empathy.co, where I've spent the last seven years scaling search-relevance infrastructure. Lately most of my building is AI agent systems — an MCP note server for team agents, LLM serving experiments on a single NVIDIA GB10 — held to the same backend bar: CI/CD that gets out of the way, observability that pages the right person, and code a teammate can read without a tour guide.",
   /** Tech summary — used by the chatbot persona. */
-  tagline: "Cloud-native systems · Java · Micronaut · Kubernetes",
+  tagline: "Backend + AI agent systems · Java · Micronaut · Kubernetes",
   nav: [
     { label: "Assistant", href: "#assistant" },
     { label: "Work", href: "#work" },
