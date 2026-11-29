@@ -26,13 +26,16 @@ export default function ChatbotLauncher({
     if (prefersReduced) return;
 
     const key = "chatbot-pulse-shown";
-    if (!sessionStorage.getItem(key)) {
-      setShouldPulse(true);
-      sessionStorage.setItem(key, "1");
-      // Remove the pulse after one animation cycle (~2 s)
-      const t = setTimeout(() => setShouldPulse(false), 2_000);
-      return () => clearTimeout(t);
-    }
+    if (sessionStorage.getItem(key)) return;
+    sessionStorage.setItem(key, "1");
+    // Trigger the pulse on the next frame (avoids a synchronous setState in
+    // the effect body) and remove it after one animation cycle (~2 s).
+    const raf = requestAnimationFrame(() => setShouldPulse(true));
+    const t = setTimeout(() => setShouldPulse(false), 2_000);
+    return () => {
+      cancelAnimationFrame(raf);
+      clearTimeout(t);
+    };
   }, []);
 
   return (

@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useSyncExternalStore } from 'react';
 import { createPortal } from 'react-dom';
 import { site } from '@/lib/site';
 
@@ -77,6 +77,11 @@ function SocialIcon({ label }: { label: string }) {
 
 // ─── Navbar ──────────────────────────────────────────────────────────────────
 
+/** Stable no-op subscribe for the useSyncExternalStore mounted pattern. */
+function subscribeNoop() {
+  return () => {};
+}
+
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeHref, setActiveHref] = useState<string>('');
@@ -84,9 +89,13 @@ export default function Navbar() {
   // The <header> has backdrop-filter which makes it a containing block for
   // position:fixed children in Chrome/Safari, collapsing the menu to 0px height.
   // Portalling to document.body ensures the menu is positioned vs. the viewport.
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => { setMounted(true); }, []);
+  // useSyncExternalStore is the SSR-safe "mounted" pattern: server snapshot is
+  // false, client snapshot is true, with no setState-in-effect cascade.
+  const mounted = useSyncExternalStore(
+    subscribeNoop,
+    () => true,
+    () => false
+  );
 
   // ── Active section via IntersectionObserver ──────────────────────────────
   useEffect(() => {
