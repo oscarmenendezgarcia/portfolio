@@ -23,4 +23,9 @@ export const PRINCIPLES: readonly Principle[] = [
     title: "Automate the path to production.",
     body: "Pipelines should make the safe thing the easy thing. ArgoCD, GitHub Actions and a green test suite beat heroics every time.",
   },
+  {
+    number: "4.",
+    title: "Agents need protocols, not vibes.",
+    body: "A handoff between agents is an API call in a prose costume. Pending until handled, idempotent retries, untrusted-input fences — the same contracts I'd demand of any service, because agents fail at machine speed.",
+  },
 ] as const;
