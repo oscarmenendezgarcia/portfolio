@@ -20,7 +20,9 @@ const LINKEDIN =
 
 /**
  * Assembles the system prompt from live site data.
- * Result is deterministic for the same module state and stays well under 4 KB.
+ * Result is deterministic for the same module state and stays under 5 KB
+ * (budget asserted in __tests__/chatbot/persona.test.ts; raised from 4 KB
+ * when the fifth project card and the fourth principle landed).
  */
 export function buildSystemPrompt(): string {
   const projectList = projects
@@ -54,9 +56,6 @@ export function buildSystemPrompt(): string {
 - Tagline: ${site.tagline}
 - Bio: ${site.bio}
 - Languages: Spanish (native), English (professional)
-
-# Recent focus — AI-powered systems
-Over the past year Oscar has worked primarily on AI solutions: conversational experiences with RAG (Retrieval-Augmented Generation), LLM observability and tracing with Langfuse, and LiteLLM as an LLM gateway for model routing and cost control — on top of his core cloud-native backend expertise.
 
 # Projects
 ${projectList}

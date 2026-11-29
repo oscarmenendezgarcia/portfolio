@@ -104,12 +104,12 @@ export default async function WritingArticlePage({
         <footer className="mt-12 pt-6 border-t border-border/20">
           <p className="text-sm text-text-secondary/70">
             Written by {site.name}. Questions?{" "}
-            <a
+            <Link
               href="/#assistant"
               className="text-accent hover:underline decoration-accent/40 underline-offset-4"
             >
               Ask the assistant
-            </a>{" "}
+            </Link>{" "}
             or{" "}
             <a
               href={site.socials.find((s) => s.label === "Email")?.href}

@@ -2,7 +2,7 @@
 // Run with: node --experimental-strip-types --test __tests__/chatbot/persona.test.ts
 //
 // Verifies that buildSystemPrompt() is a pure function that includes all
-// required content (project titles, email, rules) and stays under 4 000 chars.
+// required content (project titles, email, rules) and stays under 5 000 chars.
 
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
@@ -22,11 +22,13 @@ describe("buildSystemPrompt", () => {
     assert.ok(typeof prompt === "string" && prompt.length > 0);
   });
 
-  it("stays under 4 000 characters", () => {
+  it("stays under 5 000 characters", () => {
+    // Budget raised from 4 000 when the fifth project card (GB10), the
+    // Relevo card and the fourth philosophy principle landed.
     const prompt = buildSystemPrompt();
     assert.ok(
-      prompt.length < 4_000,
-      `Prompt is ${prompt.length} chars — must be < 4 000`
+      prompt.length < 5_000,
+      `Prompt is ${prompt.length} chars — must be < 5 000`
     );
   });
 

@@ -73,7 +73,7 @@ export const site = {
   /** ≤160 characters — used in <meta name="description"> and OpenGraph */
   description: "Full-stack systems, AI products, and interfaces worth using.",
   /** 2-sentence narrative — used by the chatbot persona. */
-  bio: "I design and run cloud-native microservices for empathy.co, where I've spent the last seven years scaling search-relevance infrastructure. Lately most of my building is AI agent systems — an MCP note server for team agents, LLM serving experiments on a single NVIDIA GB10 — held to the same backend bar: CI/CD that gets out of the way, observability that pages the right person, and code a teammate can read without a tour guide.",
+  bio: "I design and run cloud-native microservices for empathy.co, where I've spent the last seven years scaling search-relevance infrastructure. Lately most of my building is AI agent systems — MCP servers, agent-to-agent protocols, RAG with Langfuse tracing and LiteLLM gateways, local LLM serving — held to the same backend bar: CI/CD that gets out of the way, observability that pages the right person, and code a teammate can read without a tour guide.",
   /** Tech summary — used by the chatbot persona. */
   tagline: "Backend + AI agent systems · Java · Micronaut · Kubernetes",
   nav: [
@@ -151,7 +151,7 @@ export const projects: ProjectCard[] = [
     kind: "project",
     title: "Local AI on NVIDIA GB10",
     description:
-      "LLM serving experiments on a single DGX Spark: fp8 KV cache, MTP speculative decoding and NVFP4 checkpoints, measured end to end.",
+      "Serving experiments on a single DGX Spark: fp8 KV cache, MTP speculative decoding and NVFP4, measured end to end.",
     role: "Maintainer (independent fork)",
     href: "https://github.com/oscarmenendezgarcia/Qwen3.8-Flash-Next-Single-DGX-Spark",
     status: "in-progress",
