@@ -25,7 +25,7 @@ export default function Writing() {
         </h2>
 
         <ol className="flex flex-col divide-y divide-border/20" role="list">
-          {ARTICLES.map((article) => (
+          {sortedArticles.map((article) => (
             <li key={article.date + article.title} className="py-4 first:pt-0 last:pb-0">
               <div className="flex items-baseline gap-2 mb-1.5">
                 <time dateTime={article.date} className="text-[11px] font-mono text-text-secondary/50 tabular-nums shrink-0">
