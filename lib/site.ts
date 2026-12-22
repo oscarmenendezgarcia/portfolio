@@ -71,7 +71,8 @@ export const site = {
   /** Canonical URL. Override with NEXT_PUBLIC_SITE_URL in production. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://portfolio.local",
   /** ≤160 characters — used in <meta name="description"> and OpenGraph */
-  description: "Full-stack systems, AI products, and interfaces worth using.",
+  description:
+    "Seven years scaling search backends in Java on Kubernetes. Now building what AI agents run on: protocols, MCP servers, local LLM serving.",
   /** 2-sentence narrative — used by the chatbot persona. */
   bio: "I design and run cloud-native microservices for empathy.co, where I've spent the last seven years scaling search-relevance infrastructure. Lately most of my building is AI agent systems — MCP servers, agent-to-agent protocols, RAG with Langfuse tracing and LiteLLM gateways, local LLM serving — held to the same backend bar: CI/CD that gets out of the way, observability that pages the right person, and code a teammate can read without a tour guide.",
   /** Tech summary — used by the chatbot persona. */
