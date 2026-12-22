@@ -26,6 +26,6 @@ export const PRINCIPLES: readonly Principle[] = [
   {
     number: "4.",
     title: "Agents need protocols, not vibes.",
-    body: "A handoff between agents is an API call in a prose costume. Pending until handled, idempotent retries, untrusted-input fences — the same contracts I'd demand of any service, because agents fail at machine speed.",
+    body: "A handoff between agents is an API call in a prose costume. It gets a service's contract: pending until handled, idempotent retries, untrusted input fenced.",
   },
 ] as const;
