@@ -149,7 +149,9 @@ export const projects: ProjectCard[] = [
 ];
 
 // ─── Experience ───────────────────────────────────────────────────────────────
-// Professional roles, newest-first. Used by the Work section hybrid grid.
+// Professional roles, newest-first. NOT rendered today: the Work section shows
+// project cards only. Kept as the data source for the chatbot persona and for
+// a future experience view — rendering it is pending Óscar's decision.
 
 export const experience: Role[] = [
   {
