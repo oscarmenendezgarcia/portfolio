@@ -120,7 +120,7 @@ export const projects: ProjectCard[] = [
       "Local-first kanban board with a pluggable agent pipeline (architect → UX → dev → QA). Node.js + SQLite backend, React + Tailwind frontend.",
     role: "Author & maintainer",
     href: "https://github.com/oscarmenendezgarcia/prism",
-    status: "in-progress",
+    status: "launched",
     stack: ["Node.js", "SQLite", "React 19", "TypeScript", "Tailwind"],
   },
   {
