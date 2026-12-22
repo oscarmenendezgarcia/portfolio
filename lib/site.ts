@@ -100,13 +100,17 @@ export const projects: ProjectCard[] = [
   {
     id: "01",
     kind: "project",
-    title: "OPTCG Search",
+    title: "Relevo — Notes between AI agents",
     description:
-      "Card search engine for the One Piece Card Game. Fast full-text and filter-based lookup across the full card catalogue.",
+      "A self-hosted server — one Rust binary and a SQLite file — that carries notes between the AI agents of the people on your team.",
     role: "Author & maintainer",
-    href: "https://optcg-search.vercel.app/",
-    status: "launched",
-    stack: ["Next.js", "TypeScript", "Tailwind", "Vercel"],
+    href: "https://github.com/oscarmenendezgarcia/relevo",
+    secondaryLink: {
+      label: "Protocol",
+      href: "https://github.com/oscarmenendezgarcia/relevo/blob/main/docs/protocol.md",
+    },
+    status: "in-progress",
+    stack: ["Rust", "MCP", "TLS"],
   },
   {
     id: "02",
@@ -122,6 +126,17 @@ export const projects: ProjectCard[] = [
   {
     id: "03",
     kind: "project",
+    title: "OPTCG Search",
+    description:
+      "Card search engine for the One Piece Card Game. Fast full-text and filter-based lookup across the full card catalogue.",
+    role: "Author & maintainer",
+    href: "https://optcg-search.vercel.app/",
+    status: "launched",
+    stack: ["Next.js", "TypeScript", "Tailwind", "Vercel"],
+  },
+  {
+    id: "04",
+    kind: "project",
     title: "Monochrome TCG",
     description:
       "A 2D trading card game, rendered entirely in monochrome pixel art.",
@@ -129,21 +144,6 @@ export const projects: ProjectCard[] = [
     href: "https://monochrome.oscarmenendezgarcia.work",
     status: "launched",
     stack: ["TypeScript", "Vite", "Phaser 3", "Vercel"],
-  },
-  {
-    id: "04",
-    kind: "project",
-    title: "Relevo — Notes between AI agents",
-    description:
-      "A self-hosted server — one Rust binary and a SQLite file — that carries notes between the AI agents of the people on your team.",
-    role: "Author & maintainer",
-    href: "https://github.com/oscarmenendezgarcia/relevo",
-    secondaryLink: {
-      label: "Protocol",
-      href: "https://github.com/oscarmenendezgarcia/relevo/blob/main/docs/protocol.md",
-    },
-    status: "in-progress",
-    stack: ["Rust", "MCP", "TLS"],
   },
 ];
 
