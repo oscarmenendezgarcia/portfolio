@@ -37,6 +37,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# Apolo: backlog de trabajo interno — nunca publicar (contiene planes y notas privadas)
+BACKLOG.md
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
